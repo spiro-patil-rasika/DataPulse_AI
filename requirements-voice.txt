@@ -1,0 +1,8 @@
+# Optional: microphone support for Voice Input (install after requirements.txt).
+# PyAudio often fails on pip + Python 3.13 on Windows — prefer conda or Python 3.11/3.12.
+pyaudio>=0.2.14
+# Optional: offline TTS for voice demo (falls back silently if missing).
+pyttsx3>=2.90
+# Optional: Google TTS + playback (only used if pyttsx3 fails).
+# gTTS>=2.5.0
+# playsound>=1.3.0
